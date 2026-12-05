@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2962FF">
+<title>Pin&amp;Try</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pin&amp;Try">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 1-1 1.7M12 17h.01"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="currentColor" stroke="none"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h11"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.6 1.5A3.8 3.8 0 0 1 17 18z"/></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4.5L20 15M20 20v-5h-5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.6 1 2.5 2 3 0-3-.5-5.5 1-8.5z"/></symbol>
+  <symbol id="i-review" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-book-open" viewBox="0 0 24 24"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2zM22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-google" viewBox="0 0 24 24"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z" fill="#4285F4" stroke="none"/><path d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z" fill="#34A853" stroke="none"/><path d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9z" fill="#FBBC05" stroke="none"/><path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5L6.4 10C7.2 7.7 9.4 6 12 6z" fill="#EA4335" stroke="none"/></symbol>
+</svg>
+<section id="auth" aria-labelledby="auth-title">
+  <div class="wrap">
+    <div class="mark"><svg class="ic lg" style="stroke-width:1.6"><use href="#i-book-open"/></svg></div>
+    <h1 id="auth-title" style="font-size:36px">Pin&amp;Try</h1>
+    <p class="lead"><span data-txt="auth_tagline">Organize matérias, ciclos e revisões em um só lugar!</span></p>
+    <div class="card">
+      <h2>Entrar ou criar conta</h2>
+      <div id="gbtn"></div>
+      <div id="gnote" class="note" hidden></div>
+      <div class="or">ou</div>
+      <div class="seg" role="group" aria-label="Tipo de acesso">
+        <button class="on" data-act="authTab" data-v="login">Entrar</button>
+        <button data-act="authTab" data-v="signup">Criar conta</button>
+      </div>
+      <label for="s-name" hidden>Nome</label><input id="s-name" placeholder="Seu nome" autocomplete="name" hidden>
+      <label for="s-email">E-mail</label><input id="s-email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+      <label for="s-pass">Senha</label><input id="s-pass" type="password" autocomplete="current-password" placeholder="Mínimo de 8 caracteres">
+      <div id="s-age-wrap" hidden><label for="s-age">Faixa etária (obrigatória)</label><select id="s-age"><option value="" selected disabled>Selecione</option><option>Até 17 anos</option><option>18 a 24 anos</option><option>25 a 34 anos</option><option>35 a 44 anos</option><option>45 a 59 anos</option><option>60 anos ou mais</option><option>Prefiro não informar</option></select></div>
+      <div id="s-err" class="note" style="color:var(--accent-2)" role="alert" hidden></div>
+      <button class="btn primary" data-act="siteSubmit" id="s-go" style="width:100%;margin-top:14px">Entrar</button>
+      <button class="link" data-act="fpStart" style="margin-top:12px;width:100%">Esqueci minha senha</button>
+      <div id="terms-box" class="terms" hidden>
+        <input type="checkbox" id="terms-ck" aria-label="Aceito os termos">
+        <div>Li e aceito os <button class="link" data-act="legalModal">Termos de uso</button> e a <button class="link" data-act="legalModal">Política de privacidade</button>.</div>
+      </div>
+      <div class="or">ou</div>
+      <button class="btn" data-act="local" style="width:100%">Usar sem conta</button>
+      <p class="note">Sem conta, tudo fica salvo neste aparelho. Com o Google, seus dados sincronizam entre os seus aparelhos!</p>
+    </div>
+  </div>
+  <div id="authfoot"></div>
+</section>
+<section id="recover" aria-label="Recuperar senha" hidden></section>
+<header class="top" id="top"></header>
+<div id="consent"></div>
+<div id="drawer" class="drawer"><div class="scrim" data-act="menu"></div><div class="panel" id="panel"></div></div>
+<div id="app">
+  <nav id="nav" aria-label="Navegação principal"></nav>
+  <main id="view"></main>
+  <footer class="foot">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <strong class="foot-brand">Pin&amp;Try</strong>
+        <p><span data-txt="footer_tagline">Organize seus estudos com planejamento automático, timer e revisões espaçadas.</span> Simples, do jeito que você precisa!</p>
+      </div>
+      <div class="foot-col" role="navigation" aria-label="Navegação do rodapé">
+        <h3>Navegação</h3>
+        <button data-act="tab" data-v="dash">Início</button>
+        <button data-act="tab" data-v="plan">Ciclo de estudos</button>
+        <button data-act="tab" data-v="cards">Cartões</button>
+        <button data-act="support" data-s="help">Ajuda</button>
+      </div>
+      <div class="foot-col">
+        <h3>Contato</h3>
+        <a data-mail="footer" href="mailto:pintrystudy@gmail.com">pintrystudy@gmail.com</a>
+        <p><span data-txt="footer_hours">Atendimento 100% online</span></p>
+        <p>Feito em São Paulo, SP, Brasil</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="foot-legal">
+        <button data-act="support" data-s="legal">Termos de uso</button>
+        <button data-act="support" data-s="legal">Política de privacidade</button>
+      </div>
+      <span class="foot-copy">© 2026 Pin&amp;Try. Todos os direitos reservados.</span>
+      <span class="foot-ver" data-act="ver">Versão 1.2.0</span>
+    </div>
+  </footer>
+</div>
+<div id="modal" role="presentation"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
